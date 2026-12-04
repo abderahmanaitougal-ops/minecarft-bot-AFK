@@ -1,0 +1,37 @@
+{
+  "bot-account": {
+    "username": "AFKBot",
+    "offline": true
+  },
+  "server": {
+    "ip": "127.0.0.1",
+    "port": 19132,
+    "version": "1.19.80"
+  },
+  "utils": {
+    "chat-messages": {
+      "enabled": true,
+      "repeat-delay": 120,
+      "messages": [
+        "Hello everyone!",
+        "I'm just chilling here."
+      ]
+    },
+    "swing-arm": {
+      "enabled": true,
+      "interval": 15000
+    },
+    "auto-reconnect": true,
+    "reconnect-min-delay": 3000,
+    "reconnect-max-delay": 120000,
+    "connect-timeout": 60000,
+    "leave-rejoin": {
+      "enabled": false,
+      "min-stay": 60000,
+      "max-stay": 300000
+    }
+  },
+  "dashboard": {
+    "enabled": true
+  }
+}
