@@ -4,9 +4,9 @@
     "offline": true
   },
   "server": {
-    "ip": "127.0.0.1",
-    "port": 19132,
-    "version": "1.19.80"
+    "ip": "aitougal.aternos.me",
+    "port": 52250,
+    "version": "1.19.83.01"
   },
   "utils": {
     "chat-messages": {
